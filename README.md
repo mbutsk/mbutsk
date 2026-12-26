@@ -1,6 +1,6 @@
-# Hi
+# It's a me, Mario!
 
-I'm python (mostly) coder from Belarus
+I'm coder from Belarus
 
 ## My socials
 
@@ -15,6 +15,4 @@ I'm python (mostly) coder from Belarus
 * [GitHub (???)](https://github.com/mbutsk)
 * [Genius](https://genius.com/mbutsk)
 * [My Telegram channel with thoughts and photos](https://t.me/@cudounaje)
-(mostly in belarusian)
-* [My Telegram channel with shitposts and reposts](https://t.me/@gladtract)
-(mostly in russian)
+(in belarusian)
